@@ -1,0 +1,20 @@
+{
+  "dataset_total_projects": 22,
+  "dataset_total_proposed_cost_million_rp": 2046,
+  "dataset_total_beneficiaries_kk": 4378,
+  "experiment_1_budgets_tested": [
+    240,
+    350,
+    450,
+    550,
+    650,
+    800
+  ],
+  "counter_example_highlight": {
+    "budget_million_rp": 650,
+    "greedy_kk": 1526,
+    "dp_optimal_kk": 1620,
+    "lost_kk": 94,
+    "lost_pct": 5.8
+  }
+}

@@ -1,0 +1,381 @@
+{
+  "pagu_studi_kasus_juta_rp": 650,
+  "greedy": {
+    "total_manfaat_kk": 1526,
+    "biaya_terpakai_juta_rp": 604,
+    "sisa_anggaran_juta_rp": 46,
+    "proyek_terpilih": [
+      {
+        "kode": "P03",
+        "nama": "Pemasangan PJU Tenaga Surya Jalan Desa (14 Titik)",
+        "biaya": 58,
+        "manfaat_kk": 166,
+        "rasio": 2.86
+      },
+      {
+        "kode": "P05",
+        "nama": "Rehabilitasi Posyandu Melati & Alat Antropometri",
+        "biaya": 46,
+        "manfaat_kk": 134,
+        "rasio": 2.91
+      },
+      {
+        "kode": "P12",
+        "nama": "Pembangunan Fasilitas Pengolahan Sampah TPS3R",
+        "biaya": 96,
+        "manfaat_kk": 236,
+        "rasio": 2.46
+      },
+      {
+        "kode": "P13",
+        "nama": "Jaringan Internet Publik & Sistem Informasi Desa",
+        "biaya": 38,
+        "manfaat_kk": 116,
+        "rasio": 3.05
+      },
+      {
+        "kode": "P16",
+        "nama": "Pembangunan Gorong-Gorong Akses Sekolah RW 03",
+        "biaya": 52,
+        "manfaat_kk": 148,
+        "rasio": 2.85
+      },
+      {
+        "kode": "P17",
+        "nama": "Pengadaan Cermin Tikungan & Rambu Jalan Dusun III",
+        "biaya": 42,
+        "manfaat_kk": 120,
+        "rasio": 2.86
+      },
+      {
+        "kode": "P18",
+        "nama": "Pembangunan Taman Bacaan & Balai Warga Dusun II",
+        "biaya": 88,
+        "manfaat_kk": 186,
+        "rasio": 2.11
+      },
+      {
+        "kode": "P20",
+        "nama": "Revitalisasi Los & Drainase Pasar Desa",
+        "biaya": 184,
+        "manfaat_kk": 420,
+        "rasio": 2.28
+      }
+    ]
+  },
+  "program_dinamis_optimal": {
+    "total_manfaat_kk": 1620,
+    "biaya_terpakai_juta_rp": 648,
+    "sisa_anggaran_juta_rp": 2,
+    "proyek_terpilih": [
+      {
+        "kode": "P03",
+        "nama": "Pemasangan PJU Tenaga Surya Jalan Desa (14 Titik)",
+        "biaya": 58,
+        "manfaat_kk": 166,
+        "rasio": 2.86
+      },
+      {
+        "kode": "P05",
+        "nama": "Rehabilitasi Posyandu Melati & Alat Antropometri",
+        "biaya": 46,
+        "manfaat_kk": 134,
+        "rasio": 2.91
+      },
+      {
+        "kode": "P06",
+        "nama": "Perluasan Jaringan Air Bersih PAMSIMAS Dusun IV",
+        "biaya": 168,
+        "manfaat_kk": 378,
+        "rasio": 2.25
+      },
+      {
+        "kode": "P07",
+        "nama": "Pembangunan Jembatan Titian Penghubung Dusun I-II",
+        "biaya": 148,
+        "manfaat_kk": 322,
+        "rasio": 2.18
+      },
+      {
+        "kode": "P12",
+        "nama": "Pembangunan Fasilitas Pengolahan Sampah TPS3R",
+        "biaya": 96,
+        "manfaat_kk": 236,
+        "rasio": 2.46
+      },
+      {
+        "kode": "P13",
+        "nama": "Jaringan Internet Publik & Sistem Informasi Desa",
+        "biaya": 38,
+        "manfaat_kk": 116,
+        "rasio": 3.05
+      },
+      {
+        "kode": "P16",
+        "nama": "Pembangunan Gorong-Gorong Akses Sekolah RW 03",
+        "biaya": 52,
+        "manfaat_kk": 148,
+        "rasio": 2.85
+      },
+      {
+        "kode": "P17",
+        "nama": "Pengadaan Cermin Tikungan & Rambu Jalan Dusun III",
+        "biaya": 42,
+        "manfaat_kk": 120,
+        "rasio": 2.86
+      }
+    ]
+  },
+  "selisih_manfaat_kk": 94,
+  "selisih_persen": 5.8,
+  "kode_hanya_di_greedy": [
+    "P18",
+    "P20"
+  ],
+  "kode_hanya_di_dp": [
+    "P06",
+    "P07"
+  ],
+  "jejak_langkah_greedy": [
+    {
+      "urutan_rasio": 1,
+      "kode": "P13",
+      "nama": "Jaringan Internet Publik & Sistem Informasi Desa",
+      "biaya_juta_rp": 38,
+      "manfaat_kk": 116,
+      "rasio": 3.0526,
+      "keputusan_greedy": "DIPILIH",
+      "akumulasi_biaya": 38,
+      "sisa_anggaran": 612,
+      "akumulasi_manfaat_kk": 116
+    },
+    {
+      "urutan_rasio": 2,
+      "kode": "P05",
+      "nama": "Rehabilitasi Posyandu Melati & Alat Antropometri",
+      "biaya_juta_rp": 46,
+      "manfaat_kk": 134,
+      "rasio": 2.913,
+      "keputusan_greedy": "DIPILIH",
+      "akumulasi_biaya": 84,
+      "sisa_anggaran": 566,
+      "akumulasi_manfaat_kk": 250
+    },
+    {
+      "urutan_rasio": 3,
+      "kode": "P03",
+      "nama": "Pemasangan PJU Tenaga Surya Jalan Desa (14 Titik)",
+      "biaya_juta_rp": 58,
+      "manfaat_kk": 166,
+      "rasio": 2.8621,
+      "keputusan_greedy": "DIPILIH",
+      "akumulasi_biaya": 142,
+      "sisa_anggaran": 508,
+      "akumulasi_manfaat_kk": 416
+    },
+    {
+      "urutan_rasio": 4,
+      "kode": "P17",
+      "nama": "Pengadaan Cermin Tikungan & Rambu Jalan Dusun III",
+      "biaya_juta_rp": 42,
+      "manfaat_kk": 120,
+      "rasio": 2.8571,
+      "keputusan_greedy": "DIPILIH",
+      "akumulasi_biaya": 184,
+      "sisa_anggaran": 466,
+      "akumulasi_manfaat_kk": 536
+    },
+    {
+      "urutan_rasio": 5,
+      "kode": "P16",
+      "nama": "Pembangunan Gorong-Gorong Akses Sekolah RW 03",
+      "biaya_juta_rp": 52,
+      "manfaat_kk": 148,
+      "rasio": 2.8462,
+      "keputusan_greedy": "DIPILIH",
+      "akumulasi_biaya": 236,
+      "sisa_anggaran": 414,
+      "akumulasi_manfaat_kk": 684
+    },
+    {
+      "urutan_rasio": 6,
+      "kode": "P12",
+      "nama": "Pembangunan Fasilitas Pengolahan Sampah TPS3R",
+      "biaya_juta_rp": 96,
+      "manfaat_kk": 236,
+      "rasio": 2.4583,
+      "keputusan_greedy": "DIPILIH",
+      "akumulasi_biaya": 332,
+      "sisa_anggaran": 318,
+      "akumulasi_manfaat_kk": 920
+    },
+    {
+      "urutan_rasio": 7,
+      "kode": "P20",
+      "nama": "Revitalisasi Los & Drainase Pasar Desa",
+      "biaya_juta_rp": 184,
+      "manfaat_kk": 420,
+      "rasio": 2.2826,
+      "keputusan_greedy": "DIPILIH",
+      "akumulasi_biaya": 516,
+      "sisa_anggaran": 134,
+      "akumulasi_manfaat_kk": 1340
+    },
+    {
+      "urutan_rasio": 8,
+      "kode": "P06",
+      "nama": "Perluasan Jaringan Air Bersih PAMSIMAS Dusun IV",
+      "biaya_juta_rp": 168,
+      "manfaat_kk": 378,
+      "rasio": 2.25,
+      "keputusan_greedy": "DITOLAK (Butuh Rp168 Jt, Sisa hanya Rp134 Jt)",
+      "akumulasi_biaya": 516,
+      "sisa_anggaran": 134,
+      "akumulasi_manfaat_kk": 1340
+    },
+    {
+      "urutan_rasio": 9,
+      "kode": "P09",
+      "nama": "Pengaspalan Lapen Jalan Poros RW 04 (320 m)",
+      "biaya_juta_rp": 156,
+      "manfaat_kk": 346,
+      "rasio": 2.2179,
+      "keputusan_greedy": "DITOLAK (Butuh Rp156 Jt, Sisa hanya Rp134 Jt)",
+      "akumulasi_biaya": 516,
+      "sisa_anggaran": 134,
+      "akumulasi_manfaat_kk": 1340
+    },
+    {
+      "urutan_rasio": 10,
+      "kode": "P07",
+      "nama": "Pembangunan Jembatan Titian Penghubung Dusun I-II",
+      "biaya_juta_rp": 148,
+      "manfaat_kk": 322,
+      "rasio": 2.1757,
+      "keputusan_greedy": "DITOLAK (Butuh Rp148 Jt, Sisa hanya Rp134 Jt)",
+      "akumulasi_biaya": 516,
+      "sisa_anggaran": 134,
+      "akumulasi_manfaat_kk": 1340
+    },
+    {
+      "urutan_rasio": 11,
+      "kode": "P01",
+      "nama": "Rabat Beton Jalan Usaha Tani Dusun I (280 m)",
+      "biaya_juta_rp": 136,
+      "manfaat_kk": 290,
+      "rasio": 2.1324,
+      "keputusan_greedy": "DITOLAK (Butuh Rp136 Jt, Sisa hanya Rp134 Jt)",
+      "akumulasi_biaya": 516,
+      "sisa_anggaran": 134,
+      "akumulasi_manfaat_kk": 1340
+    },
+    {
+      "urutan_rasio": 12,
+      "kode": "P18",
+      "nama": "Pembangunan Taman Bacaan & Balai Warga Dusun II",
+      "biaya_juta_rp": 88,
+      "manfaat_kk": 186,
+      "rasio": 2.1136,
+      "keputusan_greedy": "DIPILIH",
+      "akumulasi_biaya": 604,
+      "sisa_anggaran": 46,
+      "akumulasi_manfaat_kk": 1526
+    },
+    {
+      "urutan_rasio": 13,
+      "kode": "P10",
+      "nama": "Rehabilitasi Saluran Irigasi Tersier Blok Timur",
+      "biaya_juta_rp": 118,
+      "manfaat_kk": 242,
+      "rasio": 2.0508,
+      "keputusan_greedy": "DITOLAK (Butuh Rp118 Jt, Sisa hanya Rp46 Jt)",
+      "akumulasi_biaya": 604,
+      "sisa_anggaran": 46,
+      "akumulasi_manfaat_kk": 1526
+    },
+    {
+      "urutan_rasio": 14,
+      "kode": "P02",
+      "nama": "Pembangunan Drainase Lingkungan RW 02 (210 m)",
+      "biaya_juta_rp": 92,
+      "manfaat_kk": 188,
+      "rasio": 2.0435,
+      "keputusan_greedy": "DITOLAK (Butuh Rp92 Jt, Sisa hanya Rp46 Jt)",
+      "akumulasi_biaya": 604,
+      "sisa_anggaran": 46,
+      "akumulasi_manfaat_kk": 1526
+    },
+    {
+      "urutan_rasio": 15,
+      "kode": "P14",
+      "nama": "Normalisasi Embung Penampung Air Pertanian",
+      "biaya_juta_rp": 84,
+      "manfaat_kk": 168,
+      "rasio": 2.0,
+      "keputusan_greedy": "DITOLAK (Butuh Rp84 Jt, Sisa hanya Rp46 Jt)",
+      "akumulasi_biaya": 604,
+      "sisa_anggaran": 46,
+      "akumulasi_manfaat_kk": 1526
+    },
+    {
+      "urutan_rasio": 16,
+      "kode": "P19",
+      "nama": "Pembangunan Sumur Bor Irigasi Lahan Kering Dusun IV",
+      "biaya_juta_rp": 74,
+      "manfaat_kk": 144,
+      "rasio": 1.9459,
+      "keputusan_greedy": "DITOLAK (Butuh Rp74 Jt, Sisa hanya Rp46 Jt)",
+      "akumulasi_biaya": 604,
+      "sisa_anggaran": 46,
+      "akumulasi_manfaat_kk": 1526
+    },
+    {
+      "urutan_rasio": 17,
+      "kode": "P11",
+      "nama": "Rehabilitasi Gedung PAUD Desa & Sarana Edukasi",
+      "biaya_juta_rp": 68,
+      "manfaat_kk": 132,
+      "rasio": 1.9412,
+      "keputusan_greedy": "DITOLAK (Butuh Rp68 Jt, Sisa hanya Rp46 Jt)",
+      "akumulasi_biaya": 604,
+      "sisa_anggaran": 46,
+      "akumulasi_manfaat_kk": 1526
+    },
+    {
+      "urutan_rasio": 18,
+      "kode": "P04",
+      "nama": "Pembangunan Talud Penahan Tanah Dusun III (130 m)",
+      "biaya_juta_rp": 104,
+      "manfaat_kk": 198,
+      "rasio": 1.9038,
+      "keputusan_greedy": "DITOLAK (Butuh Rp104 Jt, Sisa hanya Rp46 Jt)",
+      "akumulasi_biaya": 604,
+      "sisa_anggaran": 46,
+      "akumulasi_manfaat_kk": 1526
+    },
+    {
+      "urutan_rasio": 19,
+      "kode": "P08",
+      "nama": "Program Sanitasi / Jambanisasi Keluarga (20 Unit)",
+      "biaya_juta_rp": 54,
+      "manfaat_kk": 40,
+      "rasio": 0.7407,
+      "keputusan_greedy": "DITOLAK (Butuh Rp54 Jt, Sisa hanya Rp46 Jt)",
+      "akumulasi_biaya": 604,
+      "sisa_anggaran": 46,
+      "akumulasi_manfaat_kk": 1526
+    },
+    {
+      "urutan_rasio": 20,
+      "kode": "P15",
+      "nama": "Bantuan Rehabilitasi Rumah Tidak Layak Huni (6 Unit)",
+      "biaya_juta_rp": 78,
+      "manfaat_kk": 18,
+      "rasio": 0.2308,
+      "keputusan_greedy": "DITOLAK (Butuh Rp78 Jt, Sisa hanya Rp46 Jt)",
+      "akumulasi_biaya": 604,
+      "sisa_anggaran": 46,
+      "akumulasi_manfaat_kk": 1526
+    }
+  ]
+}
